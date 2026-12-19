@@ -1,7 +1,7 @@
 {
-  "build": 29,
-  "version": "1.29",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-29.zip",
-  "sha256": "e7e9a6c66d31d4c375a23a9ef4d22a1a77f5cd4d814bb1e23194e3852e4aa1b9",
-  "notes": "Tap Option to talk, no more text"
+  "build": 31,
+  "version": "1.31",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-31.zip",
+  "sha256": "1ecab45cdb0b611d48bbeaa0083e2aa06d44472b05d2008ff9269e71790038ae",
+  "notes": "Option turns listening on and off"
 }
