@@ -1,7 +1,7 @@
 {
-  "build": 31,
-  "version": "1.31",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-31.zip",
-  "sha256": "1ecab45cdb0b611d48bbeaa0083e2aa06d44472b05d2008ff9269e71790038ae",
-  "notes": "Option turns listening on and off"
+  "build": 33,
+  "version": "1.33",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-33.zip",
+  "sha256": "97053dcd1ac2b1e67608d2c4e9e105c157167081d27224a333964dc0300d8ff0",
+  "notes": "Understands you better (Apple's new speech model), stop works more reliably"
 }
