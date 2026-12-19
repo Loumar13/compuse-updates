@@ -1,7 +1,7 @@
 {
-  "build": 35,
-  "version": "1.35",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-35.zip",
-  "sha256": "12c7f72d5c2865e25f05899df0333ebc17edee61362e450db50abaf951c96a3b",
-  "notes": "Both speech engines listen; the new one switches itself off if it doesn't work on your Mac"
+  "build": 36,
+  "version": "1.36",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-36.zip",
+  "sha256": "9624620820510b84f40d54b79e2bce8bfd69a1c9b116b7df3ad380aad6219d13",
+  "notes": "Fixes the freeze while listening"
 }
