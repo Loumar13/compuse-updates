@@ -1,7 +1,7 @@
 {
-  "build": 36,
-  "version": "1.36",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-36.zip",
-  "sha256": "9624620820510b84f40d54b79e2bce8bfd69a1c9b116b7df3ad380aad6219d13",
-  "notes": "Fixes the freeze while listening"
+  "build": 38,
+  "version": "1.38",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-38.zip",
+  "sha256": "32ae15c7c8ffc20c91db4aefe95aeb97938932d92bdae8c1cd0dff02025254d0",
+  "notes": "No more freezing while listening; 'no'/'wait'/'stop' cancel a send countdown"
 }
