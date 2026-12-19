@@ -1,7 +1,7 @@
 {
-  "build": 33,
-  "version": "1.33",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-33.zip",
-  "sha256": "97053dcd1ac2b1e67608d2c4e9e105c157167081d27224a333964dc0300d8ff0",
-  "notes": "Understands you better (Apple's new speech model), stop works more reliably"
+  "build": 35,
+  "version": "1.35",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-35.zip",
+  "sha256": "12c7f72d5c2865e25f05899df0333ebc17edee61362e450db50abaf951c96a3b",
+  "notes": "Both speech engines listen; the new one switches itself off if it doesn't work on your Mac"
 }
