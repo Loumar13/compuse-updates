@@ -1,7 +1,7 @@
 {
-  "build": 25,
-  "version": "1.25",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-25.zip",
-  "sha256": "789bbd81c253dfa94898d5ae927f9f62c0d1e7e810bfd9a57b427759643d2ea8",
-  "notes": "Self-update test: if you see this, updates work"
+  "build": 27,
+  "version": "1.27",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-27.zip",
+  "sha256": "e51307bf9c0a52eda0c28a207609c0ba60174f698dab01e410a4c9c7ab4c9f93",
+  "notes": "Self-update works! Calendar, texting people and Apple's on-device AI are in."
 }
