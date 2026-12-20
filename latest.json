@@ -1,7 +1,7 @@
 {
-  "build": 46,
-  "version": "1.46",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-46.zip",
-  "sha256": "2a1ad56dfc4f727873f40e5bc0c52860565adcdac8b011ed605f33a6a82f3b8c",
-  "notes": "'open Claude' brings its window back"
+  "build": 47,
+  "version": "v47",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v47.zip",
+  "sha256": "0c77266d54985a046c431e79255c646f1a21225cff96dbbdbcb9bb2fa726d28b",
+  "notes": "Versions are now called v47, v48…"
 }
