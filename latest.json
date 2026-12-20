@@ -1,7 +1,7 @@
 {
-  "build": 40,
-  "version": "1.40",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-40.zip",
-  "sha256": "a024064e6fabd3565e1b93538a695e3c387adaf3607d74ff19a743bef586dc51",
-  "notes": "Remembers your last 10 tasks, copes with misheard words"
+  "build": 42,
+  "version": "1.42",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-42.zip",
+  "sha256": "9d83288040a4f1e646f2c233bb66b5d2781a918c20f1dd66c216bcf9f921e634",
+  "notes": "Only one Compuse: old copies go to the Trash"
 }
