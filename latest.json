@@ -1,7 +1,7 @@
 {
-  "build": 45,
-  "version": "1.45",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-45.zip",
-  "sha256": "f18bef15f743e1ce3ec2e609cd090895c895df626c819fc5adff5633fa1e9e9f",
-  "notes": "Fixes the freezes (animation deadlock); say 'copy diagnostics'"
+  "build": 46,
+  "version": "1.46",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-46.zip",
+  "sha256": "2a1ad56dfc4f727873f40e5bc0c52860565adcdac8b011ed605f33a6a82f3b8c",
+  "notes": "'open Claude' brings its window back"
 }
