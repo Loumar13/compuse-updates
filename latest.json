@@ -1,7 +1,7 @@
 {
-  "build": 38,
-  "version": "1.38",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-38.zip",
-  "sha256": "32ae15c7c8ffc20c91db4aefe95aeb97938932d92bdae8c1cd0dff02025254d0",
-  "notes": "No more freezing while listening; 'no'/'wait'/'stop' cancel a send countdown"
+  "build": 40,
+  "version": "1.40",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-40.zip",
+  "sha256": "a024064e6fabd3565e1b93538a695e3c387adaf3607d74ff19a743bef586dc51",
+  "notes": "Remembers your last 10 tasks, copes with misheard words"
 }
