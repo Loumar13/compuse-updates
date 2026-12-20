@@ -1,7 +1,7 @@
 {
-  "build": 43,
-  "version": "1.43",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-43.zip",
-  "sha256": "9fcc4d648a1d86c96cfb20afb76520d1a384707d3a701275dd00807e93a8d27a",
-  "notes": "Waits when you pause mid-sentence; hears Claude better"
+  "build": 45,
+  "version": "1.45",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-45.zip",
+  "sha256": "f18bef15f743e1ce3ec2e609cd090895c895df626c819fc5adff5633fa1e9e9f",
+  "notes": "Fixes the freezes (animation deadlock); say 'copy diagnostics'"
 }
