@@ -1,7 +1,7 @@
 {
-  "build": 52,
-  "version": "v52",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v52.zip",
-  "sha256": "2bad1364335f4668c543ba981ac97c990485ede2452a0f692d210f3941304f1b",
-  "notes": "Daily limit is now $3.28"
+  "build": 55,
+  "version": "v55",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v55.zip",
+  "sha256": "ae36f2db7225c3617b6f58c78e86c9f5f08f407b591ed45fddbab4cde4f1248c",
+  "notes": "Tests once whether Sonnet 5.6 is as fast as 5.5, and switches if it is"
 }
