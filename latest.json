@@ -1,7 +1,7 @@
 {
-  "build": 51,
-  "version": "v51",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v51.zip",
-  "sha256": "3224e35f168fe0e8ad70cff306a018d0a91a9f86b6b287e46eb0995da54ec95a",
-  "notes": "Understands unclear speech better, and does files, folders, the Dock and menus directly"
+  "build": 52,
+  "version": "v52",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v52.zip",
+  "sha256": "2bad1364335f4668c543ba981ac97c990485ede2452a0f692d210f3941304f1b",
+  "notes": "Daily limit is now $3.28"
 }
