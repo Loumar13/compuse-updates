@@ -1,7 +1,7 @@
 {
-  "build": 69,
-  "version": "v69",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v69.zip",
-  "sha256": "69f47baf86607b38b112011104db22e25e18af83c17d668f7df4052aa2a24647",
-  "notes": "New logo in Skydive's style: a glassy blue cloud, bigger, no background, clear of the notch"
+  "build": 77,
+  "version": "v77",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v77.zip",
+  "sha256": "e654e8890ffb0c94e4f97af730c9acf22c6291cb0dd60bef234686e69fda5826",
+  "notes": "Talk through FreeFlow: tap Option, dictate, and Compuse starts by itself"
 }
