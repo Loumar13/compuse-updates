@@ -1,7 +1,7 @@
 {
-  "build": 55,
-  "version": "v55",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v55.zip",
-  "sha256": "ae36f2db7225c3617b6f58c78e86c9f5f08f407b591ed45fddbab4cde4f1248c",
-  "notes": "Tests once whether Sonnet 5.6 is as fast as 5.5, and switches if it is"
+  "build": 63,
+  "version": "v63",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v63.zip",
+  "sha256": "4ebe958e18213658d5222510ee1285399ec752a14a730224a8d4f12f9bb948b3",
+  "notes": "Works in real time (draws, plays slow games, watches the screen), new logo under the notch, monthly limit"
 }
