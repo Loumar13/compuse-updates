@@ -1,7 +1,7 @@
 {
-  "build": 88,
-  "version": "v88",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v88.zip",
-  "sha256": "a2a0009d3adc0222c382cf639b941694082ce08a20dcb0d5eb61972199c3eec5",
-  "notes": "Compuse understands you much better by itself: a strong speech model on your Mac hears every sentence once more (downloads once, about 610 MB)"
+  "build": 91,
+  "version": "v91",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v91.zip",
+  "sha256": "5a306c075a3ae9beb852367993ca9f38b00896c2aa35fc5e648b7f984991a5fb",
+  "notes": "No more wrong apps: Compuse opens an app only when it's sure, does the whole request, and thinks before the first step"
 }
