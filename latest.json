@@ -1,7 +1,7 @@
 {
-  "build": 77,
-  "version": "v77",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v77.zip",
-  "sha256": "e654e8890ffb0c94e4f97af730c9acf22c6291cb0dd60bef234686e69fda5826",
-  "notes": "Talk through FreeFlow: tap Option, dictate, and Compuse starts by itself"
+  "build": 88,
+  "version": "v88",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v88.zip",
+  "sha256": "a2a0009d3adc0222c382cf639b941694082ce08a20dcb0d5eb61972199c3eec5",
+  "notes": "Compuse understands you much better by itself: a strong speech model on your Mac hears every sentence once more (downloads once, about 610 MB)"
 }
