@@ -1,7 +1,7 @@
 {
-  "build": 99,
-  "version": "v99",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v99.source",
-  "sha256": "7c8c888ef7ea00fa306d9721af9ff08fe83416992bf105262e8f8bc0f2115f43",
-  "notes": "Writes into the chat that's open, real scrolling, faster clicks, FreeFlow's speech model built in"
+  "build": 100,
+  "version": "v100",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v100.source",
+  "sha256": "591bd99da6a0ebdfe56c57e1f2ab0e480b4bc57dac9bafaaed3524c4e84102ad",
+  "notes": "An advisor: when Compuse is stuck or it's important, Opus gives short advice instead of taking over"
 }
