@@ -1,7 +1,7 @@
 {
-  "build": 100,
-  "version": "v100",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v100.source",
-  "sha256": "591bd99da6a0ebdfe56c57e1f2ab0e480b4bc57dac9bafaaed3524c4e84102ad",
-  "notes": "An advisor: when Compuse is stuck or it's important, Opus gives short advice instead of taking over"
+  "build": 101,
+  "version": "v101",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v101.source",
+  "sha256": "f5b45505d1235837eb251d78dcd832a8637be6a3d3957a9f30e5c875f9d0fde5",
+  "notes": "Haiku mode: say “Haiku mode” to work much cheaper, “Sonnet mode” to go back"
 }
