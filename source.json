@@ -1,7 +1,7 @@
 {
-  "build": 103,
-  "version": "v103",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v103.source",
-  "sha256": "f9401cd2bb3245819f0eb05b93b647fe72a37198d0b34523b3f9f2c421afc0b9",
-  "notes": "Hears you better: when one of the two speech models writes nonsense, the clearer version counts"
+  "build": 104,
+  "version": "v104",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v104.source",
+  "sha256": "85124989108541afee8886eb4dad6fcfdfa2627863bfcaa224e476d125bb6a67",
+  "notes": "Finishes faster after closing or minimizing windows and when you go on talking, and finds text on long pages with Command-F"
 }
