@@ -1,7 +1,7 @@
 {
-  "build": 104,
-  "version": "v104",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v104.source",
-  "sha256": "85124989108541afee8886eb4dad6fcfdfa2627863bfcaa224e476d125bb6a67",
-  "notes": "Finishes faster after closing or minimizing windows and when you go on talking, and finds text on long pages with Command-F"
+  "build": 105,
+  "version": "v105",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v105.source",
+  "sha256": "60e8777ec11e9bcf8f607b9b2b3b4b7ac33fa7131440e158478524b96503296c",
+  "notes": "Reacts only to clear instructions, stays quiet in calls, and “prompt Claude” writes what you say until you say “send”"
 }
