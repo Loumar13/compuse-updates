@@ -1,7 +1,7 @@
 {
-  "build": 105,
-  "version": "v105",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v105.source",
-  "sha256": "60e8777ec11e9bcf8f607b9b2b3b4b7ac33fa7131440e158478524b96503296c",
-  "notes": "Reacts only to clear instructions, stays quiet in calls, and “prompt Claude” writes what you say until you say “send”"
+  "build": 106,
+  "version": "v106",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v106.source",
+  "sha256": "7f9fc62d76e82494e4944a7491c9ce34dc32082a7ae21436929721a4bf55fa3d",
+  "notes": "Hears you and not the speakers, sees your second screen, and understands more of your commands"
 }
