@@ -1,7 +1,7 @@
 {
-  "build": 106,
-  "version": "v106",
-  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v106.source",
-  "sha256": "7f9fc62d76e82494e4944a7491c9ce34dc32082a7ae21436929721a4bf55fa3d",
-  "notes": "Hears you and not the speakers, sees your second screen, and understands more of your commands"
+  "build": 107,
+  "version": "v107",
+  "url": "https://raw.githubusercontent.com/Loumar13/compuse-updates/main/Compuse-v107.source",
+  "sha256": "591a0bccd204800a6d0537194e1ce37dffebbd813e5a0dde5101118ac535c6a0",
+  "notes": "Hold ⌃ Control to dictate into any app, and FreeFlow gets a working microphone again"
 }
